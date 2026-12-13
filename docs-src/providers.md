@@ -32,4 +32,6 @@ I want to take a moment to express gratitude to the providers mentioned below fo
 
 10. **OpenProxyList**
 
+## Optional Authenticated Fallback
 
+Public free proxy lists often expire quickly or get rate-limited by stricter targets. When `ProxyInterface` raises `ValueError` or returns blocked endpoints, you can pair it with an optional authenticated residential gateway via environment variables — see [Using Authenticated Fallback](Getting%20Started/Using-Authenticated-Fallback.md) and `examples/proxy302_fallback.py`.
